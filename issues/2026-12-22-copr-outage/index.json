@@ -1,0 +1,13 @@
+{
+  "is": "issue",
+  "title": "Copr outage",
+  "createdAt": "2026-12-22 11:30:00 +0100 +0100",
+  "lastMod": "2026-12-22 13:45:38 +0100 +0100",
+  "permalink": "https://status.packit.dev/issues/2026-12-22-copr-outage/",
+  "severity": "disrupted",
+  "resolved": true,
+  "informational": false,
+  "resolvedAt": "2026-12-22T13:30:00+01:00",
+  "affected": ["Copr"],
+  "filename": "2026-12-22-copr-outage.md"
+}
